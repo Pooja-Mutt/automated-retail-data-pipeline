@@ -1,0 +1,6 @@
+requests
+Faker
+pandas
+psycopg2-binary
+SQLAlchemy
+python-dotenv
